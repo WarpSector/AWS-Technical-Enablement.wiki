@@ -5,6 +5,7 @@
 * [[Amazon EC2|Amazon-EC2]]
 * [[Amazon S3 & Storage|Amazon-S3]]
 * [[AWS Networking|AWS Networking]]
+* [[Amazon Databases|Amazon DB Services]]
 
 ---
 *More modules actively deploying...*
