@@ -4,6 +4,7 @@
 * [[AWS Global Infrastructure|AWS-Global-Infrastructure]]
 * [[Amazon EC2|Amazon-EC2]]
 * [[Amazon S3 & Storage|Amazon-S3]]
+* [[AWS Networking|AWS Networking]]
 
 ---
 *More modules actively deploying...*
