@@ -5,6 +5,7 @@
 **Domain 1: Cloud Concepts**
 
 **Domain 2: Security & Compliance**
+* [[IAM|Authentication and IAM]]
 
 **Domain 3: Technology**
 * [[AWS Global Infrastructure|AWS-Global-Infrastructure]]
