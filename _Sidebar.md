@@ -13,7 +13,7 @@
 * [[Amazon S3 & Storage|Amazon-S3]]
 * [[AWS Networking|AWS Networking]]
 * [[Amazon Databases|Amazon DB Services]]
-* [[AWS Serverless Sevices|AWS Serverless Services]]
+* [[AWS Serverless Solutions|AWS Serverless Solutions]]
 
 **Domain 4: Billing & Pricing**
 
