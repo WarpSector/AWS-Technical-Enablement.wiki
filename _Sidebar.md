@@ -1,6 +1,5 @@
-### 📚 AWS Enablement Architecture
-
-**Homepage**
+## 📚 AWS Enablement Wiki
+### ☁️ AWS Cloud Practitioner (CLF-C02)
 * [[Main|Home]]
 
 **Domain 1: Cloud Concepts**
@@ -19,5 +18,9 @@
 
 **Domain 4: Billing & Pricing**
 
----
-*Wiki currently under construction...*
+### 🤖 AWS AI Practitioner (AIF-C01)
+**[🚧 Active Build Pipeline]**
+* [[AI and ML Fundamentals]]
+* [[Generative AI & Foundation Models]]
+* [[Machine Learning Implementation]]
+* [[Security & Responsible AI]]
