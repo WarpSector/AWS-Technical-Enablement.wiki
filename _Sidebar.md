@@ -1,5 +1,9 @@
 ### 📚 AWS Enablement Architecture
 
+**Domain 1: Cloud Concepts**
+
+**Domain 2: Security & Compliance**
+
 **Domain 3: Technology**
 * [[AWS Global Infrastructure|AWS-Global-Infrastructure]]
 * [[Amazon EC2|Amazon-EC2]]
@@ -8,5 +12,7 @@
 * [[Amazon Databases|Amazon DB Services]]
 * [[AWS Serverless Sevices|AWS Serverless Services]]
 
+**Domain 4: Billing & Pricing**
+
 ---
-*More modules actively deploying...*
+*Wiki currently under construction...*
