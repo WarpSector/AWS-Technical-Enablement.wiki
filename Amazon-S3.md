@@ -24,22 +24,22 @@
 graph TD
     subgraph Region [AWS Region]
         
-        S3[(Amazon S3 \n Object Storage)]:::s3style
+        S3[(Amazon S3 <br> Object Storage)]:::s3style
         
         subgraph VPC [Virtual Private Cloud]
             
-            EFS[(Amazon EFS \n Shared File Storage)]:::efsstyle
+            EFS[(Amazon EFS <br> Shared File Storage)]:::efsstyle
             
             subgraph AZ1 [Availability Zone A]
                 EC2_1[EC2 Instance]
-                EBS_1[(EBS Volume \n Block Storage)]:::ebsstyle
+                EBS_1[(EBS Volume <br> Block Storage)]:::ebsstyle
                 EC2_1 --- EBS_1
                 EC2_1 -. "Mounts via NFS" .-> EFS
             end
             
             subgraph AZ2 [Availability Zone B]
                 EC2_2[EC2 Instance]
-                EBS_2[(EBS Volume \n Block Storage)]:::ebsstyle
+                EBS_2[(EBS Volume <br> Block Storage)]:::ebsstyle
                 EC2_2 --- EBS_2
                 EC2_2 -. "Mounts via NFS" .-> EFS
             end
