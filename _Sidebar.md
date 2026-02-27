@@ -17,6 +17,7 @@
 * [[Migration, AI/ML/DL|Migration AI EUC]]
 
 **Domain 4: Billing & Pricing**
+* [[AWS Billing|Billing and Pricing]]
 
 ### 🤖 AWS AI Practitioner (AIF-C01)
 **[🚧 Active Build Pipeline]**
