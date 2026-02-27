@@ -14,6 +14,7 @@
 * [[AWS Networking|AWS Networking]]
 * [[Amazon Databases|Amazon DB Services]]
 * [[AWS Serverless Solutions|AWS Serverless Solutions]]
+* [[Automation and the CI/CD Pipeline|Auotmation and the CI CD Pipeline]]
 
 **Domain 4: Billing & Pricing**
 
