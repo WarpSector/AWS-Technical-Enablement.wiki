@@ -6,6 +6,7 @@
 * [[Amazon S3 & Storage|Amazon-S3]]
 * [[AWS Networking|AWS Networking]]
 * [[Amazon Databases|Amazon DB Services]]
+* [[AWS Serverless Sevices|AWS Serverless Services]]
 
 ---
 *More modules actively deploying...*
