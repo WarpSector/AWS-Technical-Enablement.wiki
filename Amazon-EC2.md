@@ -11,9 +11,10 @@ Welcome to the AWS-Self-Enablement wiki!
 graph TD
     subgraph Region [AWS Region]
         subgraph VPC [Virtual Private Cloud]
-            ALB[Application Load Balancer]
+                    IGW[Internet Gateway]
             subgraph AZ [Availability Zone]
-                subgraph Subnet [Public or Private Subnet]
+                subgraph Subnet [Public Subnet]
+                    ALB[Application Load Balancer]
                     ASG[Auto Scaling Group]
                     EC2_1[EC2 Instance]
                     EC2_2[EC2 Instance]
@@ -21,7 +22,8 @@ graph TD
                     ASG -. Monitors & Scales .-> EC2_2
                 end
             end
-            ALB ==> ASG
+                    IGW ==> ALB            
+                    ALB ==> ASG
         end
     end
     CloudWatch((Amazon CloudWatch)) -. Health Checks .-> ASG
