@@ -15,6 +15,7 @@
 * [[Amazon Databases|Amazon DB Services]]
 * [[AWS Serverless Solutions|AWS Serverless Solutions]]
 * [[Automation and the CI/CD Pipeline|Automation]]
+* [[Migration, AI/ML/DL|Migration AI EUC]]
 
 **Domain 4: Billing & Pricing**
 
