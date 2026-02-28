@@ -1,6 +1,8 @@
 ## 📚 AWS Enablement Wiki
+
+[[Main|Home]]
+
 ### ☁️ AWS Cloud Practitioner (CLF-C02)
-* [[Main|Home]]
 
 **Domain 1: Cloud Concepts**
 * [[Cloud Concepts|Cloud Practitioner Cloud Concepts]]
