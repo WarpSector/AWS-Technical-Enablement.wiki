@@ -20,7 +20,7 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 * **Domain 2: Security & Compliance**
   * [[Domain 2: IAM  | Cloud Practitioner Authentication and IAM]]
   * [[Domain 2: Cloud Security and Identity | Cloud Practitioner Cloud Security and Identity]]
-  * [[Domain 2: Management and Compliance | Cloud Practitioner Cloud Management]]
+  * [[Domain 2: Cloud Management & Compliance | Cloud Practitioner Cloud Management]]
 * **Domain 3: Technology**
   * [[AWS Global Architecture | Cloud Practitioner AWS-Global-Infrastructure]]
   * [[Amazon EC2 | Cloud Practitioner Amazon-EC2]]
