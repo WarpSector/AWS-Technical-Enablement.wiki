@@ -12,21 +12,22 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 *The foundational curriculum for understanding cloud infrastructure.*
 
 * **Domain 1: Cloud Concepts**
-  * [[Domain 1: Cloud Concepts | Domain-1-Cloud-Concepts]]
-  * [[Domain 1: Well Architected Framework | Domain-1-Well-Architected-Framework]]
-  * [[Domain 1: Cloud Adoption Framework | Domain-1-Cloud-Adoption-Framework]]
-  * [[Domain 1: Shared Responsibility | Domain-1-Shared-Responsibility]]
-  * [[Domain 1: APIs | Domain-1-APIs]]
+  * [[Domain 1: Cloud Concepts | Cloud Practitioner Cloud Concepts]]
+  * [[Domain 1: Well Architected Framework | Cloud Practitioner Well Architected Framework]]
+  * [[Domain 1: Cloud Adoption Framework | Cloud Practitioner CAF]]
+  * [[Domain 1: Shared Responsibility | Cloud Practitioner Shared Responsibility]]
+  * [[Domain 1: APIs | Cloud Practitioner APIs]]
 * **Domain 2: Security & Compliance**
-  * [[Domain 2: IAM and Access | Domain-2-IAM-and-Access]]
-  * [[Domain 2: Cloud Security | Domain-2-Cloud-Security]]
-  * [[Domain 2: Management and Compliance | Domain-2-Management-and-Compliance]]
-* **Domain 3: Technology Architecture**
-  * [[EC2 Compute]]
-  * [[Storage Infrastructure]]
-  * [[Global Networking]]
-  * [[Database Offerings]]
-  * [[AWS Serverless Services]]
+  * [[Domain 2: IAM and Access | Cloud Practitioner Authentication and IAM]]
+  * [[Domain 2: Cloud Security | Cloud Practitioner Cloud Security and Identity]]
+  * [[Domain 2: Management and Compliance | Cloud Practitioner Cloud Management]]
+* **Domain 3: Technology**
+  * [[AWS Global Architecture | Cloud Practitioner AWS-Global-Infrastructure]]
+  * [[Amazon EC2 | Cloud Practitioner Amazon-EC2]]
+  * [[Amazon S3 & Storage | Cloud Practitioner Amazon-S3]]
+  * [[AWS Networking | Cloud Practitioner AWS Networking]]
+  * [[Amazon Databases | Cloud Practitioner AWS Networking]]
+  * [[AWS Serverless Services | Cloud Practitioner AWS Serverless Solutions]]
   * [[Automation and CICD]]
   * [[Migration AI and EUC]]
 * **Domain 4: Billing and FinOps**
