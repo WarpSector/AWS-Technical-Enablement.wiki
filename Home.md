@@ -1,7 +1,50 @@
-Welcome to the AWS-Self-Enablement wiki!
+# 📚 Welcome to the Cloud Enablement Wiki
 
-*Under Construction. Currently building Domain 3...*
+Welcome to the central hub for cloud architecture and artificial intelligence enablement. 
 
-Visit the raw Markdowns by clicking on the "Code" tab.
+This Wiki is designed to translate complex, highly technical cloud engineering concepts into an accessible, curriculum sequence. This knowledge base provides the foundational vocabulary and architectural concepts to help you understand the technology.
+
+Please use the sidebar to navigate the active knowledge nodes, or jump directly into the nodes below.
+
+---
+
+## ☁️ AWS Cloud Practitioner (CLF-C02)
+*The foundational curriculum for understanding cloud infrastructure.*
+
+* **Domain 1: Cloud Concepts**
+  * [[Domain 1: Cloud Concepts | Domain-1-Cloud-Concepts]]
+  * [[Domain 1: Well Architected Framework | Domain-1-Well-Architected-Framework]]
+  * [[Domain 1: Cloud Adoption Framework | Domain-1-Cloud-Adoption-Framework]]
+  * [[Domain 1: Shared Responsibility | Domain-1-Shared-Responsibility]]
+  * [[Domain 1: APIs | Domain-1-APIs]]
+* **Domain 2: Security & Compliance**
+  * [[Domain 2: IAM and Access | Domain-2-IAM-and-Access]]
+  * [[Domain 2: Cloud Security | Domain-2-Cloud-Security]]
+  * [[Domain 2: Management and Compliance | Domain-2-Management-and-Compliance]]
+* **Domain 3: Technology Architecture**
+  * [[EC2 Compute]]
+  * [[Storage Infrastructure]]
+  * [[Global Networking]]
+  * [[Database Offerings]]
+  * [[AWS Serverless Services]]
+  * [[Automation and CICD]]
+  * [[Migration AI and EUC]]
+* **Domain 4: Billing and FinOps**
+  * [[Domain 4: Billing and Pricing | Domain-4-Billing-and-Pricing]]
+
+---
+
+## 🤖 AWS AI Practitioner (AIF-C01)
+*[🚧 Active Build Pipeline]*
+
+* **Domain 1: Fundamentals of AI, ML, and DL**
+  * [[AI and ML Fundamentals]]
+  * [[AI Concepts and Terminology | AI-Concepts-and-Terminology]]
+  * [[Traditional vs AI Problem Solving | Traditional-vs-AI-Problem-Solving]]
+  * [[AI Business Use Cases | AI-Business-Use-Cases]]
+  * [[AI ML Lifecycle and Operations | AI-ML-Lifecycle-and-Operations]]
+
+---
+*Last updated: February 2026.*
 
 
