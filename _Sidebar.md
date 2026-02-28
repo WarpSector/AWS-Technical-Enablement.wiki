@@ -6,6 +6,7 @@
 
 **Domain 2: Security & Compliance**
 * [[IAM|Authentication and IAM]]
+* [[Cloud Security and Identity|Cloud Security and Identity]]
 
 **Domain 3: Technology**
 * [[AWS Global Infrastructure|AWS-Global-Infrastructure]]
