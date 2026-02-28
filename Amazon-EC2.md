@@ -1,6 +1,4 @@
-Welcome to the AWS-Self-Enablement wiki!
-
-# ☁️ Amazon Elastic Compute Cloud (EC2) Architecture
+# ☁️ Domain 3: Amazon Elastic Compute Cloud (EC2) Architecture
 
 > **Compute is the engine of the Cloud.** Amazon EC2 provides secure, resizable virtual machines (IaaS) in the cloud, allowing you to scale capacity horizontally or vertically to meet traffic demands.
 
