@@ -32,4 +32,4 @@
 * [[AI and ML Fundamentals|AI Practitioner Fundamentals]]
 * [[AI Core Concepts and Terminology|AI Practitioner Core Concepts and Terms]]
 * [[Traditional vs. AI Problem-Solving|AI Practitioner Trad vs AI ML]]
-* [[Security & Responsible AI]]
+* [[AI Business Use Cases|AI Practitioner Business Use Cases]]
