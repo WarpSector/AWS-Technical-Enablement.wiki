@@ -18,8 +18,8 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
   * [[Domain 1: Shared Responsibility | Cloud Practitioner Shared Responsibility]]
   * [[Domain 1: APIs | Cloud Practitioner APIs]]
 * **Domain 2: Security & Compliance**
-  * [[Domain 2: IAM and Access | Cloud Practitioner Authentication and IAM]]
-  * [[Domain 2: Cloud Security | Cloud Practitioner Cloud Security and Identity]]
+  * [[Domain 2: IAM  | Cloud Practitioner Authentication and IAM]]
+  * [[Domain 2: Cloud Security and Identity | Cloud Practitioner Cloud Security and Identity]]
   * [[Domain 2: Management and Compliance | Cloud Practitioner Cloud Management]]
 * **Domain 3: Technology**
   * [[AWS Global Architecture | Cloud Practitioner AWS-Global-Infrastructure]]
