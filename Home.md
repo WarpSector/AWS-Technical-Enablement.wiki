@@ -26,9 +26,9 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
   * [[Amazon EC2 | Cloud Practitioner Amazon-EC2]]
   * [[Amazon S3 & Storage | Cloud Practitioner Amazon-S3]]
   * [[AWS Networking | Cloud Practitioner AWS Networking]]
-  * [[Amazon Databases | Cloud Practitioner AWS Networking]]
+  * [[Amazon Databases | Cloud Practitioner Amazon DB Services]]
   * [[AWS Serverless Services | Cloud Practitioner AWS Serverless Solutions]]
-  * [[Automation and CICD]]
+  * [[Automation and CI/CD]]
   * [[Migration AI and EUC]]
 * **Domain 4: Billing and FinOps**
   * [[Domain 4: Billing and Pricing | Domain-4-Billing-and-Pricing]]
