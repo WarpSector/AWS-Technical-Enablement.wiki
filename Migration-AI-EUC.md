@@ -1,4 +1,4 @@
-# 🚀 Migration, AI/ML, & End-User Computing
+# 🚀 Domain 3: Migration, AI/ML, & End-User Computing
 
 > **The final phase of Cloud Architecture is transformation.** Once an enterprise migrates its raw data to the cloud, it can leverage Artificial Intelligence and Machine Learning to turn that data into predictive insights, while empowering a globally distributed workforce with virtual desktops.
 
