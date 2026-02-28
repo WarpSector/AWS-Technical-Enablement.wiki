@@ -40,10 +40,10 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 
 * **Domain 1: Fundamentals of AI, ML, and DL**
   * [[AI and ML Fundamentals | AI Practitioner Fundamentals]]
-  * [[AI Concepts and Terminology | AI Practitioner Core Concepts and Terms]]
+  * [[AI Core Concepts and Terminology | AI Practitioner Core Concepts and Terms]]
   * [[Traditional vs AI Problem Solving | AI Practitioner Trad vs AI ML]]
   * [[AI Business Use Cases | AI Practitioner Business Use Cases]]
-  * [[AI ML Lifecycle and Operations | AI Practitioner ML Lifecycle Deployment Ops]]
+  * [[AI ML Lifecycle, Deployment, Operations | AI Practitioner ML Lifecycle Deployment Ops]]
 
 ---
 *Last updated: February 2026.*
