@@ -10,17 +10,17 @@
 * [[Cloud Management and Compliance|Cloud Practitioner Cloud Management]]
 
 **Domain 3: Technology**
-* [[AWS Global Infrastructure|AWS-Global-Infrastructure]]
-* [[Amazon EC2|Amazon-EC2]]
-* [[Amazon S3 & Storage|Amazon-S3]]
-* [[AWS Networking|AWS Networking]]
-* [[Amazon Databases|Amazon DB Services]]
-* [[AWS Serverless Solutions|AWS Serverless Solutions]]
-* [[Automation and the CI/CD Pipeline|Automation]]
-* [[Migration, AI/ML/DL|Migration AI EUC]]
+* [[AWS Global Infrastructure|Cloud Practitioner AWS-Global-Infrastructure]]
+* [[Amazon EC2|Cloud Practitioner Amazon-EC2]]
+* [[Amazon S3 & Storage|Cloud Practitioner Amazon-S3]]
+* [[AWS Networking|Cloud Practitioner AWS Networking]]
+* [[Amazon Databases|Cloud Practitioner Amazon DB Services]]
+* [[AWS Serverless Solutions|Cloud Practitioner AWS Serverless Solutions]]
+* [[Automation and the CI/CD Pipeline|Cloud Practitioner Automation]]
+* [[Migration, AI/ML/DL|Cloud Practitioner Migration AI EUC]]
 
 **Domain 4: Billing & Pricing**
-* [[AWS Billing|Billing and Pricing]]
+* [[AWS Billing|Cloud Practitioner Billing and Pricing]]
 
 ### 🤖 AWS AI Practitioner (AIF-C01)
 **[🚧 Active Build Pipeline]**
