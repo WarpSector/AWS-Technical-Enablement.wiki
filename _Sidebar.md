@@ -31,5 +31,5 @@
 **[🚧 Active Build Pipeline]**
 * [[AI and ML Fundamentals|AI Practitioner Fundamentals]]
 * [[AI Core Concepts and Terminology|AI Practitioner Core Concepts and Terms]]
-* [[Machine Learning Implementation]]
+* [[Traditional vs. AI Problem-Solving|AI Practitioner Trad vs AI ML]]
 * [[Security & Responsible AI]]
