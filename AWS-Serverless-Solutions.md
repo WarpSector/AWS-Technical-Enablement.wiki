@@ -1,4 +1,4 @@
-# ⚡ AWS Serverless Solutions & Application Integration
+# ⚡ Domain 3: AWS Serverless Solutions & Application Integration
 
 > **Serverless does not mean there are no servers.** It means you don't have to manage, provision, or patch them. AWS handles the infrastructure, high availability, and scaling automatically, allowing developers to focus entirely on writing code and building event-driven architectures.
 
