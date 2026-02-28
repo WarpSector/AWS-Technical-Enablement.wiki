@@ -13,7 +13,7 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 
 * **Domain 1: Cloud Concepts**
   * [[Domain 1: Cloud Concepts | Cloud Practitioner Cloud Concepts]]
-  * [[Domain 1: Well Architected Framework | Cloud Practitioner Well Architected Framework]]
+  * [[Domain 1: Well-Architected Framework | Cloud Practitioner Well Architected Framework]]
   * [[Domain 1: Cloud Adoption Framework | Cloud Practitioner CAF]]
   * [[Domain 1: Shared Responsibility | Cloud Practitioner Shared Responsibility]]
   * [[Domain 1: APIs | Cloud Practitioner APIs]]
