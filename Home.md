@@ -2,7 +2,7 @@
 
 Welcome to the central hub for cloud architecture and artificial intelligence enablement. 
 
-This Wiki is designed to translate complex, highly technical cloud engineering concepts into an accessible, curriculum sequence. This knowledge base provides the foundational vocabulary and architectural concepts to help you understand the technology.
+This Wiki is designed to translate complex, highly technical cloud engineering concepts into an accessible, curriculum sequence. This knowledge base provides the foundational vocabulary and architectural concepts to help you understand the technology. The technical information in this wiki was built upon the original markdowns compiled in [this repository](https://github.com/WarpSector/AWS-Technical-Enablement).
 
 Please use the sidebar to navigate the active knowledge nodes, or jump directly into the nodes below.
 
@@ -48,4 +48,4 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 ---
 *Last updated: February 2026.*
 
-🔁[**Cycle Back to the Repo**](https://github.com/WarpSector/AWS-Technical-Enablement)
+🔁[**Cycle Back to the Source**](https://github.com/WarpSector/AWS-Technical-Enablement)
