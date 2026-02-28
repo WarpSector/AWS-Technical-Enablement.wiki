@@ -6,6 +6,7 @@
 * [[Cloud Concepts|Cloud Practitioner Cloud Concepts]]
 * [[Well-Architected Framework|Cloud Practitioner Well Architected Framework]]
 * [[Cloud Adoption Framework|Cloud Practitioner CAF]]
+* [[The Shared Responsibility Model|Cloud Practitioner Shared Responsibility]]
 
 **Domain 2: Security & Compliance**
 * [[IAM|Cloud Practitioner Authentication and IAM]]
