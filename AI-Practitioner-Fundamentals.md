@@ -56,9 +56,6 @@ The most critical difference between ML and DL is how they handle "features" (th
 
 
 
-[Image of Artificial Neural Network architecture]
-
-
 Deep Learning relies on artificial neural networks. Different types of data require different types of network architectures.
 
 | Model (Type) | The Analogy | Best Input Data | Primary Exam Use Case |
