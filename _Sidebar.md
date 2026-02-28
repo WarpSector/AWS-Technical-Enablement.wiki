@@ -1,6 +1,6 @@
 ## 📚 AWS Enablement Wiki
 
-[[Main|Home]]
+* [[Main|Home]]
 
 ### ☁️ AWS Cloud Practitioner (CLF-C02)
 
