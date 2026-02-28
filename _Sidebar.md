@@ -29,7 +29,7 @@
 
 ### 🤖 AWS AI Practitioner (AIF-C01)
 **[🚧 Active Build Pipeline]**
-* [[AI and ML Fundamentals]]
+* [[AI and ML Fundamentals|AI Practitioner Fundamentals]]
 * [[Generative AI & Foundation Models]]
 * [[Machine Learning Implementation]]
 * [[Security & Responsible AI]]
