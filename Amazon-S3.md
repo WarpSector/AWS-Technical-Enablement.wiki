@@ -1,4 +1,4 @@
-# 🪣 Amazon S3 & AWS Storage Ecosystem
+# 🪣 Domain 3: Amazon S3 & AWS Storage Ecosystem
 
 > **Storage is the memory of the Cloud.** Understanding the difference between Block, File, and Object storage is critical for architecting scalable, cost-effective, and highly available applications.
 
