@@ -12,15 +12,15 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 *The foundational curriculum for understanding cloud infrastructure.*
 
 * **Domain 1: Cloud Concepts**
-  * [[Domain 1: Cloud Concepts | Cloud Practitioner Cloud Concepts]]
-  * [[Domain 1: Well-Architected Framework | Cloud Practitioner Well Architected Framework]]
-  * [[Domain 1: Cloud Adoption Framework | Cloud Practitioner CAF]]
-  * [[Domain 1: Shared Responsibility | Cloud Practitioner Shared Responsibility]]
-  * [[Domain 1: APIs | Cloud Practitioner APIs]]
+  * [[Cloud Concepts | Cloud Practitioner Cloud Concepts]]
+  * [[Well-Architected Framework | Cloud Practitioner Well Architected Framework]]
+  * [[Cloud Adoption Framework | Cloud Practitioner CAF]]
+  * [[Shared Responsibility | Cloud Practitioner Shared Responsibility]]
+  * [[APIs | Cloud Practitioner APIs]]
 * **Domain 2: Security & Compliance**
-  * [[Domain 2: IAM  | Cloud Practitioner Authentication and IAM]]
-  * [[Domain 2: Cloud Security and Identity | Cloud Practitioner Cloud Security and Identity]]
-  * [[Domain 2: Cloud Management & Compliance | Cloud Practitioner Cloud Management]]
+  * [[IAM  | Cloud Practitioner Authentication and IAM]]
+  * [[Cloud Security and Identity | Cloud Practitioner Cloud Security and Identity]]
+  * [[Cloud Management & Compliance | Cloud Practitioner Cloud Management]]
 * **Domain 3: Technology**
   * [[AWS Global Architecture | Cloud Practitioner AWS-Global-Infrastructure]]
   * [[Amazon EC2 | Cloud Practitioner Amazon-EC2]]
@@ -31,7 +31,7 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
   * [[Automation and CI/CD | Cloud Practitioner Automation]]
   * [[Migration AI and EUC | Cloud Practitioner Migration AI EUC]]
 * **Domain 4: Billing and Pricing**
-  * [[Domain 4: Billing and Pricing | Cloud Practitioner Billing and Pricing]]
+  * [[Billing and Pricing | Cloud Practitioner Billing and Pricing]]
 
 ---
 
