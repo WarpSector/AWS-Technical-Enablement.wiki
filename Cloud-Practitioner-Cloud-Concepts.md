@@ -22,10 +22,6 @@ If an enterprise asks, "Why should we migrate to AWS?", these are the six defini
 ## 🛠️ 2. Cloud Computing Service Models
 
 
-
-[Image of cloud computing service models IaaS PaaS SaaS]
-
-
 Cloud services are categorized by how much you manage versus how much AWS manages.
 
 | Model | What It Is | What You Manage | User Profile & Example |
