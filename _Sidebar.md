@@ -29,6 +29,8 @@
 
 ### 🤖 AWS AI Practitioner (AIF-C01)
 **[🚧 Active Build Pipeline]**
+
+**Domain 1: Fundamentals of AI and ML**
 * [[AI and ML Fundamentals|AI Practitioner Fundamentals]]
 * [[AI Core Concepts and Terminology|AI Practitioner Core Concepts and Terms]]
 * [[Traditional vs. AI Problem-Solving|AI Practitioner Trad vs AI ML]]
