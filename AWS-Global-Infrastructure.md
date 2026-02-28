@@ -1,4 +1,4 @@
-# 🌍 AWS Global Infrastructure & Edge Computing
+# 🌍 Domain 3: AWS Global Infrastructure & Edge Computing
 
 > **The physical foundation of the Cloud.** AWS Global Infrastructure is the highly available, fault-tolerant network of data centers that powers all AWS services. Understanding how to deploy across Regions, Availability Zones, and Edge Locations is the key to minimizing latency and surviving localized failures.
 
