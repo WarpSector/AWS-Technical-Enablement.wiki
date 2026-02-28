@@ -4,6 +4,7 @@
 
 **Domain 1: Cloud Concepts**
 * [[Cloud Concepts|Cloud Practitioner Cloud Concepts]]
+* [[Well-Architected Framework|Cloud Practitioner Well Architected Framework]]
 
 **Domain 2: Security & Compliance**
 * [[IAM|Cloud Practitioner Authentication and IAM]]
