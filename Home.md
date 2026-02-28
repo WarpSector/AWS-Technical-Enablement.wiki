@@ -28,10 +28,10 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
   * [[AWS Networking | Cloud Practitioner AWS Networking]]
   * [[Amazon Databases | Cloud Practitioner Amazon DB Services]]
   * [[AWS Serverless Services | Cloud Practitioner AWS Serverless Solutions]]
-  * [[Automation and CI/CD]]
-  * [[Migration AI and EUC]]
-* **Domain 4: Billing and FinOps**
-  * [[Domain 4: Billing and Pricing | Domain-4-Billing-and-Pricing]]
+  * [[Automation and CI/CD | Cloud Practitioner Automation]]
+  * [[Migration AI and EUC | Cloud Practitioner Migration AI EUC]]
+* **Domain 4: Billing and Pricing**
+  * [[Domain 4: Billing and Pricing | Cloud Practitioner Billing and Pricing]]
 
 ---
 
@@ -39,11 +39,11 @@ Please use the sidebar to navigate the active knowledge nodes, or jump directly 
 *[🚧 Active Build Pipeline]*
 
 * **Domain 1: Fundamentals of AI, ML, and DL**
-  * [[AI and ML Fundamentals]]
-  * [[AI Concepts and Terminology | AI-Concepts-and-Terminology]]
-  * [[Traditional vs AI Problem Solving | Traditional-vs-AI-Problem-Solving]]
-  * [[AI Business Use Cases | AI-Business-Use-Cases]]
-  * [[AI ML Lifecycle and Operations | AI-ML-Lifecycle-and-Operations]]
+  * [[AI and ML Fundamentals | AI Practitioner Fundamentals]]
+  * [[AI Concepts and Terminology | AI Practitioner Core Concepts and Terms]]
+  * [[Traditional vs AI Problem Solving | AI Practitioner Trad vs AI ML]]
+  * [[AI Business Use Cases | AI Practitioner Business Use Cases]]
+  * [[AI ML Lifecycle and Operations | AI Practitioner ML Lifecycle Deployment Ops]]
 
 ---
 *Last updated: February 2026.*
