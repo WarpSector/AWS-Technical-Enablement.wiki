@@ -12,7 +12,7 @@
 **Domain 2: Security & Compliance**
 * [[IAM|Cloud Practitioner Authentication and IAM]]
 * [[Cloud Security and Identity|Cloud Practitioner Cloud Security and Identity]]
-* [[Cloud Management and Compliance|Cloud Practitioner Cloud Management]]
+* [[Cloud Management & Compliance|Cloud Practitioner Cloud Management]]
 
 **Domain 3: Technology**
 * [[AWS Global Infrastructure|Cloud Practitioner AWS-Global-Infrastructure]]
