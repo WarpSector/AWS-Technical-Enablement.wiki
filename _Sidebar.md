@@ -3,6 +3,7 @@
 * [[Main|Home]]
 
 **Domain 1: Cloud Concepts**
+* [[Cloud Concepts|Cloud Practitioner Cloud Concepts]]
 
 **Domain 2: Security & Compliance**
 * [[IAM|Cloud Practitioner Authentication and IAM]]
